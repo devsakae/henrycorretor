@@ -18,6 +18,9 @@
     "swiper": "^12.1.2",
     "web-vitals": "^2.1.4"
   },
+  "overrides": {
+    "websocket-driver": "^0.8.3"
+  },
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
